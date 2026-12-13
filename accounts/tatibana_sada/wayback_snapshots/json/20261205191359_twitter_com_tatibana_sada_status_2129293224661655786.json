@@ -1,0 +1,451 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1707741005490049024",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1278686104699285505",
+          "name": "Jeffrey Epstein"
+        }
+      },
+      {
+        "domain": {
+          "description": "A section of a government, like The Supreme Court",
+          "id": "88",
+          "name": "Political Body"
+        },
+        "entity": {
+          "description": "US Central Intelligence Agency",
+          "id": "954105882161307648",
+          "name": "US Central Intelligence Agency"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "US Central Intelligence Agency",
+          "id": "954105882161307648",
+          "name": "US Central Intelligence Agency"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Political Body",
+          "id": "1068583660914266113",
+          "name": "Government institutions"
+        }
+      }
+    ],
+    "conversation_id": "2129293224661655786",
+    "created_at": "2026-12-05T19:13:59.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T20:13:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129293224661655786"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/GlobeEyeNews/s…",
+          "end": 61,
+          "expanded_url": "https://twitter.com/GlobeEyeNews/status/2129254096104456209",
+          "start": 38,
+          "url": "https://t.co/jbp26aExAY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129293224661655786",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129254096104456209",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Every single time it's CHINAAAAAAAAAA https://t.co/jbp26aExAY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 868,
+        "media_key": "3_2129254080572956672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyhThUaIAAnRHK.jpg",
+        "width": 868
+      },
+      {
+        "height": 537,
+        "media_key": "3_2129254080610742272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyhThdasAA-Mbo.jpg",
+        "width": 510
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1707741005490049024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1278686104699285505",
+              "name": "Jeffrey Epstein"
+            }
+          },
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "description": "US Central Intelligence Agency",
+              "id": "954105882161307648",
+              "name": "US Central Intelligence Agency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Central Intelligence Agency",
+              "id": "954105882161307648",
+              "name": "US Central Intelligence Agency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political Body",
+              "id": "1068583660914266113",
+              "name": "Government institutions"
+            }
+          }
+        ],
+        "conversation_id": "2129293224661655786",
+        "created_at": "2026-12-05T19:13:59.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T20:13:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129293224661655786"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/GlobeEyeNews/s…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/GlobeEyeNews/status/2129254096104456209",
+              "start": 38,
+              "url": "https://t.co/jbp26aExAY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129293224661655786",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129254096104456209",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Every single time it's CHINAAAAAAAAAA https://t.co/jbp26aExAY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129254080572956672",
+            "3_2129254080610742272"
+          ]
+        },
+        "author_id": "1683054351647121408",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1278686104699285505",
+              "name": "Jeffrey Epstein"
+            }
+          },
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "description": "US Central Intelligence Agency",
+              "id": "954105882161307648",
+              "name": "US Central Intelligence Agency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Central Intelligence Agency",
+              "id": "954105882161307648",
+              "name": "US Central Intelligence Agency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political Body",
+              "id": "1068583660914266113",
+              "name": "Government institutions"
+            }
+          }
+        ],
+        "conversation_id": "2129254096104456209",
+        "created_at": "2026-12-05T16:38:30.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T17:38:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129254096104456209"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3HKpMUoU20",
+              "end": 135,
+              "expanded_url": "https://x.com/GlobeEyeNews/status/2129254096104456209/photo/1",
+              "media_key": "3_2129254080572956672",
+              "start": 112,
+              "url": "https://t.co/3HKpMUoU20"
+            },
+            {
+              "display_url": "pic.x.com/3HKpMUoU20",
+              "end": 135,
+              "expanded_url": "https://x.com/GlobeEyeNews/status/2129254096104456209/photo/2",
+              "media_key": "3_2129254080610742272",
+              "start": 112,
+              "url": "https://t.co/3HKpMUoU20"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129254096104456209",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2129254080572956672"
+          },
+          {
+            "media_key": "3_2129254080610742272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 285,
+          "impression_count": 123423,
+          "like_count": 1630,
+          "quote_count": 164,
+          "reply_count": 543,
+          "retweet_count": 119
+        },
+        "reply_settings": "everyone",
+        "text": "Jeffrey Epstein may have been working with Russian or Chinese intelligence, says former CIA officer Mike Baker. https://t.co/3HKpMUoU20"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T12:56:06.000Z",
+        "description": "My dm function is broken don't dm me\n私信功能坏了不要私信。\n郗重熙与谢公书，道：“王敬仁闻一年少怀问鼎，不知桓公德衰？为复后生可畏？”",
+        "id": "1707741005490049024",
+        "is_identity_verified": false,
+        "location": "习近平床底",
+        "most_recent_tweet_id": "2129293224661655786",
+        "name": "焦糖狩定",
+        "pinned_tweet_id": "2112853209836576890",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707741005490049024/1696535076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749059743040364544/kuCee5LE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 523,
+          "following_count": 1511,
+          "like_count": 12500,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 3828
+        },
+        "url": "",
+        "username": "tatibana_sada",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-23T10:00:20.000Z",
+        "description": "International Affairs, Politics, Sports, Trends, and Global Happenings from South Asia to the Middle East and Beyond.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/GlobEyeNews",
+                "end": 23,
+                "expanded_url": "https://t.me/GlobEyeNews",
+                "start": 0,
+                "url": "https://t.co/R0Ear7RY8U"
+              }
+            ]
+          }
+        },
+        "id": "1683054351647121408",
+        "is_identity_verified": false,
+        "location": "World",
+        "most_recent_tweet_id": "2129288534184038780",
+        "name": "Globe Eye News",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1683054351647121408/1692699855",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1693932087798267904/euVdeaHb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 901389,
+          "following_count": 345,
+          "like_count": 86,
+          "listed_count": 2508,
+          "media_count": 10662,
+          "tweet_count": 11177
+        },
+        "url": "https://t.co/R0Ear7RY8U",
+        "username": "GlobeEyeNews",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

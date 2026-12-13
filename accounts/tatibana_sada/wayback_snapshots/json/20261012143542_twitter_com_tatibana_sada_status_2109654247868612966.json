@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1707741005490049024",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597105094656",
+          "name": "TV/Movies Related - Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "BBC",
+          "id": "1065659570578612224",
+          "name": "BBC"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "BBC",
+          "id": "1065659570578612224",
+          "name": "BBC"
+        }
+      }
+    ],
+    "conversation_id": "2109654247868612966",
+    "created_at": "2026-10-12T14:35:42.000Z",
+    "display_text_range": [
+      0,
+      158
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T15:35:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109654247868612966"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rolande19t/sta…",
+          "end": 182,
+          "expanded_url": "https://twitter.com/rolande19t/status/2109203911336960390",
+          "start": 159,
+          "url": "https://t.co/Etb6fSMz4B"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109654247868612966",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109203911336960390",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "媚黑跟bbc/blacked倒不是一样。这个主要还是大中华圈没经历race play裤裆斗争……\nbwc/bleached难道是白皮自认哥布林嘛。主要还是欧美服版本不计较什么现代体面生活了。\n而大中华区十足是现代生活享受者。我相信你们可能模模糊糊感觉过但没认真想过的一件是大中华区的硬核男拳骇人听闻的MTF含量极高。 https://t.co/Etb6fSMz4B"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1707741005490049024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          }
+        ],
+        "conversation_id": "2109654247868612966",
+        "created_at": "2026-10-12T14:35:42.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T15:35:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109654247868612966"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rolande19t/sta…",
+              "end": 182,
+              "expanded_url": "https://twitter.com/rolande19t/status/2109203911336960390",
+              "start": 159,
+              "url": "https://t.co/Etb6fSMz4B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109654247868612966",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109203911336960390",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "媚黑跟bbc/blacked倒不是一样。这个主要还是大中华圈没经历race play裤裆斗争……\nbwc/bleached难道是白皮自认哥布林嘛。主要还是欧美服版本不计较什么现代体面生活了。\n而大中华区十足是现代生活享受者。我相信你们可能模模糊糊感觉过但没认真想过的一件是大中华区的硬核男拳骇人听闻的MTF含量极高。 https://t.co/Etb6fSMz4B"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086918899363438592",
+        "conversation_id": "2109203911336960390",
+        "created_at": "2026-10-11T08:46:14.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T09:46:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109203911336960390"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109203911336960390",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 64,
+          "impression_count": 59167,
+          "like_count": 641,
+          "quote_count": 3,
+          "reply_count": 71,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "看到有人说媚黑的本质是种族歧视真的深有同感\n完全是哥布林生态位(。)\n顺便一提白像是天龙人黄毛生态位\n我说媚黑本质就是圣女vs哥布林战败恶堕有没有懂的，可能还有点自绿要素"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T12:56:06.000Z",
+        "description": "My dm function is broken don't dm me\n私信功能坏了不要私信。\n介尔景福，介尔昭明，猗欤缉熙，允怀多福。\n//虯龍鸞鳳，以託君子 @CaramelAster00",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 82,
+                "username": "CaramelAster00"
+              }
+            ]
+          }
+        },
+        "id": "1707741005490049024",
+        "is_identity_verified": false,
+        "location": "习近平床底",
+        "most_recent_tweet_id": "2109654247868612966",
+        "name": "小餅思定",
+        "pinned_tweet_id": "2100962988446675262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707741005490049024/1696535076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749059743040364544/kuCee5LE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 519,
+          "following_count": 1536,
+          "like_count": 12401,
+          "listed_count": 0,
+          "media_count": 183,
+          "tweet_count": 3765
+        },
+        "url": "",
+        "username": "tatibana_sada",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T20:57:06.000Z",
+        "description": "一般路过的荤素不忌抖m压抑女子，搞同人和发表压抑言论的账号\n互联网流浪狗，私信随意♡不过最近很忙不一定会看xd",
+        "id": "2086918899363438592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109628166876868940",
+        "name": "rolyyy",
+        "pinned_tweet_id": "2101012434718990673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086918899363438592/1790073719",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102336385818718208/t_10ri9O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2114,
+          "following_count": 76,
+          "like_count": 4325,
+          "listed_count": 3,
+          "media_count": 17,
+          "tweet_count": 443
+        },
+        "url": "",
+        "username": "rolande19t",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

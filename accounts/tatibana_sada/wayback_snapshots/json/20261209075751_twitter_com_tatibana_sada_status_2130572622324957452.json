@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1707741005490049024",
+    "conversation_id": "2130572622324957452",
+    "created_at": "2026-12-09T07:57:51.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T08:57:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130572622324957452"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1472385349846503427",
+          "start": 3,
+          "username": "factorydoge69"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130572622324957452",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 117
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130422276004917327",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @factorydoge69: Jacky Liang (梁杰财) came to america and worked 11 hour shifts in restaurants to support his family in china. his life was…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 893,
+        "media_key": "3_2130414921179340800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZDBFVkWIAA3mAT.png",
+        "width": 669
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1707741005490049024",
+        "conversation_id": "2130572622324957452",
+        "created_at": "2026-12-09T07:57:51.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T08:57:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130572622324957452"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1472385349846503427",
+              "start": 3,
+              "username": "factorydoge69"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130572622324957452",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 117
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130422276004917327",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @factorydoge69: Jacky Liang (梁杰财) came to america and worked 11 hour shifts in restaurants to support his family in china. his life was…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130414921179340800"
+          ]
+        },
+        "author_id": "1472385349846503427",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "WeChat is a Chinese multi-purpose instant messaging, social media and mobile payment app developed by Tencent.",
+              "id": "1502373339775397892",
+              "name": "WeChat"
+            }
+          }
+        ],
+        "conversation_id": "2130422276004917327",
+        "created_at": "2026-12-08T22:00:26.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T23:00:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130422276004917327"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BGjq4TMuyH",
+              "end": 301,
+              "expanded_url": "https://x.com/factorydoge69/status/2130422276004917327/photo/1",
+              "media_key": "3_2130414921179340800",
+              "start": 278,
+              "url": "https://t.co/BGjq4TMuyH"
+            },
+            {
+              "display_url": "x.com/BKriegstein/st…",
+              "end": 325,
+              "expanded_url": "https://twitter.com/BKriegstein/status/2130341436084150413",
+              "start": 302,
+              "url": "https://t.co/tQah9QjWaI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130422276004917327",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130414921179340800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Jacky Liang (梁杰财) came to america and worked 11 hour shifts in restaurants to support his family in china. his life was an unbroken sequence of work, sleep, and studying english so that he could make more money to better support his family.\n\nin this wechat moment posted on his account he is pictured massaging his elderly mother's bad legs with the caption:\n\n如果世上\n只有一个爱你的人\n那一定是她\n日月星辰四季变换充许迟\n唯有尽孝不可待\n\ntranslated:\nIf there's just one person in the world who loves you,\nit's her.\nSun, moon, and stars, the seasons turning — all of it can be late.\nOnly caring for her can't wait.\n\nthe first two lines, \"如果世上只有一个爱你的人\" are a reference to a classic chinese mother's day song: \"世上只有妈妈好\" roughly \"Mom is the best in the world\".\n\nthree animals murdered him in the subway at night just hours before thanksgiving. instead of flying to see his ailing mother and spending time with his family on December 3rd, he was in the hospital before finally passing away on December 4th.\n\nRest In Peace Jacky."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 109,
+          "impression_count": 100010,
+          "like_count": 1598,
+          "quote_count": 9,
+          "reply_count": 37,
+          "retweet_count": 117
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130341436084150413",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Jacky Liang (梁杰财) came to america and worked 11 hour shifts in restaurants to support his family in china. his life was an unbroken sequence of work, sleep, and studying english so that he could make more money to better support his family.\n\nin this wechat moment posted on his https://t.co/BGjq4TMuyH https://t.co/tQah9QjWaI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T12:56:06.000Z",
+        "description": "My dm function is broken don't dm me\n私信功能坏了不要私信。\n//为了你，巧妙多计的大地长出香花，为了你，平静的海面微笑着 @CaramelAster00",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 80,
+                "username": "CaramelAster00"
+              }
+            ]
+          }
+        },
+        "id": "1707741005490049024",
+        "is_identity_verified": false,
+        "location": "习近平床底",
+        "most_recent_tweet_id": "2130572622324957452",
+        "name": "焦糖狩定",
+        "pinned_tweet_id": "2130299041833771160",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707741005490049024/1696535076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749059743040364544/kuCee5LE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 524,
+          "following_count": 1509,
+          "like_count": 12495,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 3829
+        },
+        "url": "",
+        "username": "tatibana_sada",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-19T01:56:43.000Z",
+        "description": "dumb/dog",
+        "id": "1472385349846503427",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130493941489250452",
+        "name": "factorydoge",
+        "pinned_tweet_id": "2130330569435443337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1472385349846503427/1783386859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1799994514641174528/PEepZhBa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10899,
+          "following_count": 2299,
+          "like_count": 432534,
+          "listed_count": 224,
+          "media_count": 4265,
+          "tweet_count": 32439
+        },
+        "url": "",
+        "username": "factorydoge69",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

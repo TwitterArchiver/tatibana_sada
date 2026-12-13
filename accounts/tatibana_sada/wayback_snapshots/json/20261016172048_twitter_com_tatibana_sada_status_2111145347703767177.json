@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111125876192505856"
+      ],
+      "media_source_tweet_id": [
+        "2111125884950253593"
+      ]
+    },
+    "author_id": "1707741005490049024",
+    "conversation_id": "2111145347703767177",
+    "created_at": "2026-10-16T17:20:48.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T18:20:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111145347703767177"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2009108884045385728",
+          "start": 3,
+          "username": "Naoimportatvv"
+        },
+        {
+          "end": 33,
+          "id": "1623114468459786241",
+          "start": 19,
+          "username": "republiqueBRA"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BoidpuVkgc",
+          "end": 76,
+          "expanded_url": "https://x.com/Naoimportatvv/status/2111125884950253593/photo/1",
+          "media_key": "3_2111125876192505856",
+          "start": 53,
+          "url": "https://t.co/BoidpuVkgc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111145347703767177",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2111125876192505856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111125884950253593",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Naoimportatvv: @republiqueBRA Hitler vendo isso: https://t.co/BoidpuVkgc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 778,
+        "media_key": "3_2111125876192505856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUw5zJaW8AAbmf7.jpg",
+        "width": 968
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111125876192505856"
+          ],
+          "media_source_tweet_id": [
+            "2111125884950253593"
+          ]
+        },
+        "author_id": "1707741005490049024",
+        "conversation_id": "2111145347703767177",
+        "created_at": "2026-10-16T17:20:48.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T18:20:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111145347703767177"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2009108884045385728",
+              "start": 3,
+              "username": "Naoimportatvv"
+            },
+            {
+              "end": 33,
+              "id": "1623114468459786241",
+              "start": 19,
+              "username": "republiqueBRA"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BoidpuVkgc",
+              "end": 76,
+              "expanded_url": "https://x.com/Naoimportatvv/status/2111125884950253593/photo/1",
+              "media_key": "3_2111125876192505856",
+              "start": 53,
+              "url": "https://t.co/BoidpuVkgc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111145347703767177",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2111125876192505856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111125884950253593",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Naoimportatvv: @republiqueBRA Hitler vendo isso: https://t.co/BoidpuVkgc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111125876192505856"
+          ]
+        },
+        "author_id": "2009108884045385728",
+        "conversation_id": "2110886233908171056",
+        "created_at": "2026-10-16T16:03:28.000Z",
+        "display_text_range": [
+          15,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T17:03:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111125884950253593"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1623114468459786241",
+              "start": 0,
+              "username": "republiqueBRA"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BoidpuVkgc",
+              "end": 57,
+              "expanded_url": "https://x.com/Naoimportatvv/status/2111125884950253593/photo/1",
+              "media_key": "3_2111125876192505856",
+              "start": 34,
+              "url": "https://t.co/BoidpuVkgc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111125884950253593",
+        "in_reply_to_user_id": "1623114468459786241",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2111125876192505856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 16150,
+          "like_count": 527,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110886233908171056",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@republiqueBRA Hitler vendo isso: https://t.co/BoidpuVkgc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T12:56:06.000Z",
+        "description": "My dm function is broken don't dm me\n私信功能坏了不要私信。\n介尔景福，介尔昭明，猗欤缉熙，允怀多福。\n//虯龍鸞鳳，以託君子 @CaramelAster00",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 82,
+                "username": "CaramelAster00"
+              }
+            ]
+          }
+        },
+        "id": "1707741005490049024",
+        "is_identity_verified": false,
+        "location": "习近平床底",
+        "most_recent_tweet_id": "2111145347703767177",
+        "name": "小餅思定",
+        "pinned_tweet_id": "2100962988446675262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707741005490049024/1696535076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749059743040364544/kuCee5LE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 531,
+          "following_count": 1544,
+          "like_count": 12512,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 3789
+        },
+        "url": "",
+        "username": "tatibana_sada",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-08T03:44:48.000Z",
+        "description": "Noticiando tudo o que não importa 🌐🎙️📺 (é opinando ksksks)",
+        "id": "2009108884045385728",
+        "is_identity_verified": false,
+        "location": "Apoiado por: CIA e Mossad ",
+        "most_recent_tweet_id": "2111127363513631151",
+        "name": "Não Importa TV 🌐",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2009108884045385728/1790625178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039434688427655168/kTefT52u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 462,
+          "like_count": 10330,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1399
+        },
+        "url": "",
+        "username": "Naoimportatvv",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-08T00:20:36.000Z",
+        "description": "République, sua pílula dissidente de posts da Gen Z. 🕊️ 🇧🇷\nLigue as notificações. 🔔\nSugestões e/ou contato via contato.republique@gmail.com ou DM. 📬",
+        "id": "1623114468459786241",
+        "is_identity_verified": false,
+        "location": "🇧🇷",
+        "most_recent_tweet_id": "2111134421927575878",
+        "name": "République",
+        "pinned_tweet_id": "2044858405869834688",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1623114468459786241/1737566015",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078162917451612160/nLc_ydon_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 99483,
+          "following_count": 11788,
+          "like_count": 15523,
+          "listed_count": 133,
+          "media_count": 35829,
+          "tweet_count": 39556
+        },
+        "url": "",
+        "username": "republiqueBRA",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

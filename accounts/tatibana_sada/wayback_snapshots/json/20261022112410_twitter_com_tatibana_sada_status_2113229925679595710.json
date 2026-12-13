@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1707741005490049024",
+    "conversation_id": "2113229925679595710",
+    "created_at": "2026-10-22T11:24:10.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T12:24:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113229925679595710"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/dwarfminer3/st…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/dwarfminer3/status/2112719030360629321",
+          "start": 27,
+          "url": "https://t.co/jaZMrX08jn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113229925679595710",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112719030360629321",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "多么丰矿的cuckposting，多么吉列的裤裆斗争 https://t.co/jaZMrX08jn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1472,
+        "media_key": "3_2112718701430784000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVHidx0bQAA5hMO.jpg",
+        "width": 2655
+      },
+      {
+        "height": 200,
+        "media_key": "3_2112718735769473024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVHifxvaEAAKG8_.png",
+        "width": 1190
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1707741005490049024",
+        "conversation_id": "2113229925679595710",
+        "created_at": "2026-10-22T11:24:10.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:24:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113229925679595710"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dwarfminer3/st…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/dwarfminer3/status/2112719030360629321",
+              "start": 27,
+              "url": "https://t.co/jaZMrX08jn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113229925679595710",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112719030360629321",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "多么丰矿的cuckposting，多么吉列的裤裆斗争 https://t.co/jaZMrX08jn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112718701430784000",
+            "3_2112718735769473024"
+          ]
+        },
+        "author_id": "1305415552953769984",
+        "conversation_id": "2112536917606809654",
+        "created_at": "2026-10-21T01:34:03.000Z",
+        "display_text_range": [
+          30,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T02:34:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112719030360629321"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "846790361104158720",
+              "start": 0,
+              "username": "ozlem_targaryen"
+            },
+            {
+              "end": 29,
+              "id": "1499419947608461315",
+              "start": 17,
+              "username": "ClownFischl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9szAEAJ3GF",
+              "end": 101,
+              "expanded_url": "https://x.com/dwarfminer3/status/2112719030360629321/photo/1",
+              "media_key": "3_2112718701430784000",
+              "start": 78,
+              "url": "https://t.co/9szAEAJ3GF"
+            },
+            {
+              "display_url": "pic.x.com/9szAEAJ3GF",
+              "end": 101,
+              "expanded_url": "https://x.com/dwarfminer3/status/2112719030360629321/photo/1",
+              "media_key": "3_2112718735769473024",
+              "start": 78,
+              "url": "https://t.co/9szAEAJ3GF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112719030360629321",
+        "in_reply_to_user_id": "846790361104158720",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2112718701430784000"
+          },
+          {
+            "media_key": "3_2112718735769473024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 44,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112594744836604263",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ozlem_targaryen @ClownFischl Li Ling is your true ancestor, So cope harder.🤣 https://t.co/9szAEAJ3GF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T12:56:06.000Z",
+        "description": "My dm function is broken don't dm me\n私信功能坏了不要私信。\n郗重熙与谢公书，道：“王敬仁闻一年少怀问鼎，不知桓公德衰？为复后生可畏？”\n//虯龍鸞鳳，以託君子 @CaramelAster00",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 114,
+                "start": 99,
+                "username": "CaramelAster00"
+              }
+            ]
+          }
+        },
+        "id": "1707741005490049024",
+        "is_identity_verified": false,
+        "location": "习近平床底",
+        "most_recent_tweet_id": "2113229925679595710",
+        "name": "小餅思定",
+        "pinned_tweet_id": "2100962988446675262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707741005490049024/1696535076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749059743040364544/kuCee5LE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 528,
+          "following_count": 1535,
+          "like_count": 12525,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 3797
+        },
+        "url": "",
+        "username": "tatibana_sada",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-14T07:58:26.000Z",
+        "description": "怎么还急得来家访了呀？😰→😭→😂→😁→🤡",
+        "id": "1305415552953769984",
+        "is_identity_verified": false,
+        "location": "East Region, Singapore",
+        "most_recent_tweet_id": "2113102892110696956",
+        "name": "DwarfMiner 🇺🇦🇵🇸🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1305415552953769984/1746668200",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1434097265904209921/T-DfMPaP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 71,
+          "like_count": 14220,
+          "listed_count": 0,
+          "media_count": 217,
+          "tweet_count": 442
+        },
+        "url": "",
+        "username": "dwarfminer3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

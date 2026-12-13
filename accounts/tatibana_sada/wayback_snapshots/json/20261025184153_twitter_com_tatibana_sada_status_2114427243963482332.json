@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1707741005490049024",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2114427243963482332",
+    "created_at": "2026-10-25T18:41:53.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T19:41:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114427243963482332"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/EverythingEndo…",
+          "end": 69,
+          "expanded_url": "https://twitter.com/EverythingEndof/status/2113775038176592203",
+          "start": 46,
+          "url": "https://t.co/xD2eh0Y6dB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114427243963482332",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113775038176592203",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "We met Hegseth at a very QIN time in his life https://t.co/xD2eh0Y6dB"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1707741005490049024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2114427243963482332",
+        "created_at": "2026-10-25T18:41:53.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:41:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114427243963482332"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/EverythingEndo…",
+              "end": 69,
+              "expanded_url": "https://twitter.com/EverythingEndof/status/2113775038176592203",
+              "start": 46,
+              "url": "https://t.co/xD2eh0Y6dB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114427243963482332",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113775038176592203",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "We met Hegseth at a very QIN time in his life https://t.co/xD2eh0Y6dB"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1366565883733102595",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Global conversation about threats of terrorism, response of governments, and national security  ",
+              "id": "847543836330958848",
+              "name": "Global security & terrorism"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2113775038176592203",
+        "created_at": "2026-10-23T23:30:15.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T00:30:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113775038176592203"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SecWar/status/…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/SecWar/status/2113746559527727121",
+              "start": 26,
+              "url": "https://t.co/my0M6deSFX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113775038176592203",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3286,
+          "impression_count": 574603,
+          "like_count": 39698,
+          "quote_count": 64,
+          "reply_count": 80,
+          "retweet_count": 3363
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113746559527727121",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Tweets from Qin Shi Huang https://t.co/my0M6deSFX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T12:56:06.000Z",
+        "description": "My dm function is broken don't dm me\n私信功能坏了不要私信。\n郗重熙与谢公书，道：“王敬仁闻一年少怀问鼎，不知桓公德衰？为复后生可畏？”\n//虯龍鸞鳳，以託君子 @CaramelAster00",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 114,
+                "start": 99,
+                "username": "CaramelAster00"
+              }
+            ]
+          }
+        },
+        "id": "1707741005490049024",
+        "is_identity_verified": false,
+        "location": "习近平床底",
+        "most_recent_tweet_id": "2114427243963482332",
+        "name": "小餅思定",
+        "pinned_tweet_id": "2100962988446675262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707741005490049024/1696535076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749059743040364544/kuCee5LE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 528,
+          "following_count": 1531,
+          "like_count": 12510,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 3800
+        },
+        "url": "",
+        "username": "tatibana_sada",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-02T01:48:01.000Z",
+        "description": "Something always happens.\n(Watch Akiba Maid War)",
+        "id": "1366565883733102595",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114373260532130072",
+        "name": "Sen Youngman",
+        "pinned_tweet_id": "1378605617213014017",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1366565883733102595/1677799655",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1865659889588002816/7yWlGzVg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1165,
+          "following_count": 2835,
+          "like_count": 154710,
+          "listed_count": 5,
+          "media_count": 4259,
+          "tweet_count": 88662
+        },
+        "url": "",
+        "username": "EverythingEndof",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

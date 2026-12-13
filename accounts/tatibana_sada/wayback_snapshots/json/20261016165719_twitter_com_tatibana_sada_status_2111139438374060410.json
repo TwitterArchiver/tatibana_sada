@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1707741005490049024",
+    "conversation_id": "2111139438374060410",
+    "created_at": "2026-10-16T16:57:19.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T17:57:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111139438374060410"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "91095173",
+          "start": 3,
+          "username": "PDXVictoria"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111139438374060410",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 33
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111065640110801118",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @PDXVictoria: Victorians!\n\nThe Tsar Platypus arrives in a navy military coat, gold epaulettes and a medal of honor. The Bolshevik Keycha…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2111065593809977344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUwC-QCXwAA8zXL.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1707741005490049024",
+        "conversation_id": "2111139438374060410",
+        "created_at": "2026-10-16T16:57:19.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T17:57:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111139438374060410"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "91095173",
+              "start": 3,
+              "username": "PDXVictoria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111139438374060410",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 33
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111065640110801118",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @PDXVictoria: Victorians!\n\nThe Tsar Platypus arrives in a navy military coat, gold epaulettes and a medal of honor. The Bolshevik Keycha…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111065593809977344"
+          ]
+        },
+        "author_id": "91095173",
+        "conversation_id": "2111065640110801118",
+        "created_at": "2026-10-16T12:04:04.000Z",
+        "display_text_range": [
+          0,
+          259
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T13:04:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111065640110801118"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "All Hail! All Bow! All Obey! For the imperious Tsar Platypus Plushie, the will of the people is a quaint suggestion, and the throne answers to no one but itself. Decked out in a navy military coat with gold epaulettes, a crimson-and-sky sash of state, and a gleaming medal of honor pinned to its chest, this sovereign of the weird mammal universe rules your gaming space with absolute authority. Get this Victoria 3 inspired creation today and expand your plushie empire, one glorious conquest at a time. Want more Paradox Interactive content?",
+              "display_url": "pdxint.at/4i8niBY",
+              "end": 239,
+              "expanded_url": "https://pdxint.at/4i8niBY",
+              "images": [
+                {
+                  "height": 1000,
+                  "url": "https://pbs.twimg.com/news_img/2111065646343606273/nkYOuUtb?format=jpg&name=orig",
+                  "width": 1000
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111065646343606273/nkYOuUtb?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 216,
+              "status": 200,
+              "title": "Tsar Platypus Plushie",
+              "unwound_url": "https://www.makeship.com/products/tsar-platypus-plushie",
+              "url": "https://t.co/nYYZTdKLWg"
+            },
+            {
+              "display_url": "pic.x.com/91zXQwvJZ3",
+              "end": 283,
+              "expanded_url": "https://x.com/PDXVictoria/status/2111065640110801118/photo/1",
+              "media_key": "3_2111065593809977344",
+              "start": 260,
+              "url": "https://t.co/91zXQwvJZ3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111065640110801118",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111065593809977344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "pdxint.at/4i8niBY",
+                "end": 239,
+                "expanded_url": "https://pdxint.at/4i8niBY",
+                "start": 216,
+                "url": "https://t.co/icbvZw8J2W"
+              },
+              {
+                "display_url": "pdxint.at/4ydKIef",
+                "end": 283,
+                "expanded_url": "https://pdxint.at/4ydKIef",
+                "start": 260,
+                "url": "https://t.co/8g4YkGiOpp"
+              }
+            ]
+          },
+          "text": "Victorians!\n\nThe Tsar Platypus arrives in a navy military coat, gold epaulettes and a medal of honor. The Bolshevik Keychain clad in a black coat and flat cap is plotting a comeback. One must choose.\n\nTsar Platypus: https://t.co/icbvZw8J2W\nBolshevik Keychain: https://t.co/8g4YkGiOpp"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 84,
+          "impression_count": 18265,
+          "like_count": 410,
+          "quote_count": 48,
+          "reply_count": 6,
+          "retweet_count": 33
+        },
+        "reply_settings": "everyone",
+        "text": "Victorians!\n\nThe Tsar Platypus arrives in a navy military coat, gold epaulettes and a medal of honor. The Bolshevik Keychain clad in a black coat and flat cap is plotting a comeback. One must choose.\n\nTsar Platypus: https://t.co/nYYZTdKLWg\nBolshevik Keychain: https://t.co/91zXQwvJZ3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T12:56:06.000Z",
+        "description": "My dm function is broken don't dm me\n私信功能坏了不要私信。\n介尔景福，介尔昭明，猗欤缉熙，允怀多福。\n//虯龍鸞鳳，以託君子 @CaramelAster00",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 82,
+                "username": "CaramelAster00"
+              }
+            ]
+          }
+        },
+        "id": "1707741005490049024",
+        "is_identity_verified": false,
+        "location": "习近平床底",
+        "most_recent_tweet_id": "2111139438374060410",
+        "name": "小餅思定",
+        "pinned_tweet_id": "2100962988446675262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707741005490049024/1696535076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749059743040364544/kuCee5LE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 531,
+          "following_count": 1543,
+          "like_count": 12506,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 3787
+        },
+        "url": "",
+        "username": "tatibana_sada",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-11-19T12:30:05.000Z",
+        "description": "Guide your nation through the tumultuous Industrial Revolution to The Great War in #Victoria3. Politics, Economy, Expansion, Revolution. History is in your hand",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 93,
+                "start": 83,
+                "tag": "Victoria3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "victoria3game.com",
+                "end": 23,
+                "expanded_url": "http://victoria3game.com/",
+                "start": 0,
+                "url": "https://t.co/YFNqPmWF77"
+              }
+            ]
+          }
+        },
+        "id": "91095173",
+        "is_identity_verified": false,
+        "location": "Stockholm, Sweden",
+        "most_recent_tweet_id": "2111065640110801118",
+        "name": "Victoria 3",
+        "pinned_tweet_id": "2095543951419687224",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/91095173/1666605942",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1584486276228694017/osN1FfgS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49640,
+          "following_count": 49,
+          "like_count": 432,
+          "listed_count": 183,
+          "media_count": 870,
+          "tweet_count": 1867
+        },
+        "url": "https://t.co/YFNqPmWF77",
+        "username": "PDXVictoria",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

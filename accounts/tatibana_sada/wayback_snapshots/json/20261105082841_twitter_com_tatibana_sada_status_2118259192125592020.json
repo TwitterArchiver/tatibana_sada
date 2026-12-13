@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1707741005490049024",
+    "conversation_id": "2118259192125592020",
+    "created_at": "2026-11-05T08:28:41.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T09:28:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118259192125592020"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1455058421040828426",
+          "start": 3,
+          "username": "slaughtermtfk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118259192125592020",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 28
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117813705941614987",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @slaughtermtfk: 女大能不能不要给眼皮下面画两肥蛆了？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1707741005490049024",
+        "conversation_id": "2118259192125592020",
+        "created_at": "2026-11-05T08:28:41.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T09:28:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118259192125592020"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1455058421040828426",
+              "start": 3,
+              "username": "slaughtermtfk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118259192125592020",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117813705941614987",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @slaughtermtfk: 女大能不能不要给眼皮下面画两肥蛆了？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1455058421040828426",
+        "conversation_id": "2117813705941614987",
+        "created_at": "2026-11-04T02:58:29.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T03:58:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117813705941614987"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117813705941614987",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 266681,
+          "like_count": 1645,
+          "quote_count": 7,
+          "reply_count": 182,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "女大能不能不要给眼皮下面画两肥蛆了？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T12:56:06.000Z",
+        "description": "My dm function is broken don't dm me\n私信功能坏了不要私信。\n郗重熙与谢公书，道：“王敬仁闻一年少怀问鼎，不知桓公德衰？为复后生可畏？”",
+        "id": "1707741005490049024",
+        "is_identity_verified": false,
+        "location": "习近平床底",
+        "most_recent_tweet_id": "2118259192125592020",
+        "name": "焦糖狩定",
+        "pinned_tweet_id": "2112853209836576890",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707741005490049024/1696535076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749059743040364544/kuCee5LE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 533,
+          "following_count": 1535,
+          "like_count": 12524,
+          "listed_count": 0,
+          "media_count": 187,
+          "tweet_count": 3820
+        },
+        "url": "",
+        "username": "tatibana_sada",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-01T06:25:46.000Z",
+        "description": "all my agony and wrath",
+        "id": "1455058421040828426",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118207624567296073",
+        "name": "bloomingloom",
+        "pinned_tweet_id": "1696555390857588974",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455058421040828426/1681279387",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1829011223985434627/fEvHVKRh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 417,
+          "like_count": 29774,
+          "listed_count": 5,
+          "media_count": 714,
+          "tweet_count": 8282
+        },
+        "url": "",
+        "username": "slaughtermtfk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

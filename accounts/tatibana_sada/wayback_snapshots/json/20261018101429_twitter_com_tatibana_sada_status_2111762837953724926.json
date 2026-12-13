@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1707741005490049024",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2111762837953724926",
+    "created_at": "2026-10-18T10:14:29.000Z",
+    "display_text_range": [
+      0,
+      152
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T11:14:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111762837953724926"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ImBreckWorsham…",
+          "end": 176,
+          "expanded_url": "https://twitter.com/ImBreckWorsham/status/2111548207570321671",
+          "start": 153,
+          "url": "https://t.co/N9z9szyquv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111762837953724926",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111548207570321671",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "J-35好景不长。我国MAGA主义制度正受到严重威胁，新保集团正任意纂改歪曲MAGA主义，为他们私利服务。他们用假保守的词藻代替MAGA主义欺骗蒙蔽美国人民的思想，他们的反恐战争论实质是新保的不断拥犹论。他不是一个真正MAGA主义者，而是一个行犹太之道借MAGA主义之皮，执凯撒王之法的美国历史上最大暴君 https://t.co/N9z9szyquv"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1707741005490049024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2111762837953724926",
+        "created_at": "2026-10-18T10:14:29.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:14:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111762837953724926"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ImBreckWorsham…",
+              "end": 176,
+              "expanded_url": "https://twitter.com/ImBreckWorsham/status/2111548207570321671",
+              "start": 153,
+              "url": "https://t.co/N9z9szyquv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111762837953724926",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111548207570321671",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "J-35好景不长。我国MAGA主义制度正受到严重威胁，新保集团正任意纂改歪曲MAGA主义，为他们私利服务。他们用假保守的词藻代替MAGA主义欺骗蒙蔽美国人民的思想，他们的反恐战争论实质是新保的不断拥犹论。他不是一个真正MAGA主义者，而是一个行犹太之道借MAGA主义之皮，执凯撒王之法的美国历史上最大暴君 https://t.co/N9z9szyquv"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1649757273487548418",
+        "conversation_id": "2111548207570321671",
+        "created_at": "2026-10-17T20:01:38.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T21:01:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111548207570321671"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111548207570321671",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 5638,
+          "like_count": 334,
+          "quote_count": 2,
+          "reply_count": 53,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "Why have so many of us decided to stop voting?\n\nIt's kind of hard to select a government when you decide to be ungovernable."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T12:56:06.000Z",
+        "description": "My dm function is broken don't dm me\n私信功能坏了不要私信。\n介尔景福，介尔昭明，猗欤缉熙，允怀多福。\n//虯龍鸞鳳，以託君子 @CaramelAster00",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 82,
+                "username": "CaramelAster00"
+              }
+            ]
+          }
+        },
+        "id": "1707741005490049024",
+        "is_identity_verified": false,
+        "location": "习近平床底",
+        "most_recent_tweet_id": "2111762837953724926",
+        "name": "小餅思定",
+        "pinned_tweet_id": "2100962988446675262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707741005490049024/1696535076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749059743040364544/kuCee5LE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 530,
+          "following_count": 1541,
+          "like_count": 12487,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 3787
+        },
+        "url": "",
+        "username": "tatibana_sada",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-22T12:49:31.000Z",
+        "description": "Constitutional Conservative. Journalist. Legal Diva ⚖️. Italian-American 🇮🇹🇺🇸 & all that implies. Unjabbed. Unindoctrinated. #1A #2A America ONLY.",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 128,
+                "start": 125,
+                "tag": "1A"
+              },
+              {
+                "end": 132,
+                "start": 129,
+                "tag": "2A"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "thepatrioticblonde.com",
+                "end": 23,
+                "expanded_url": "http://thepatrioticblonde.com",
+                "start": 0,
+                "url": "https://t.co/SHj0BKGD1S"
+              }
+            ]
+          }
+        },
+        "id": "1649757273487548418",
+        "is_identity_verified": false,
+        "location": "South Carolina",
+        "most_recent_tweet_id": "2111612974741794841",
+        "name": "ThePatrioticBlonde™🇺🇸",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649757273487548418/1771206286",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108373143458869248/dNzdPk7x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 193979,
+          "following_count": 15953,
+          "like_count": 51548,
+          "listed_count": 1045,
+          "media_count": 4982,
+          "tweet_count": 31932
+        },
+        "url": "https://t.co/SHj0BKGD1S",
+        "username": "ImBreckWorsham",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

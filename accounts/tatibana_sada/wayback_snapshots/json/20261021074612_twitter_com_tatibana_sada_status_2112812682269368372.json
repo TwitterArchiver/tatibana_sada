@@ -1,0 +1,485 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1707741005490049024",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "US Supreme Court nominee Brett Kavanaugh",
+          "id": "1016678775298260992",
+          "name": "Brett Kavanaugh"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "US Supreme Court nominee Brett Kavanaugh",
+          "id": "1016678775298260992",
+          "name": "Brett Kavanaugh"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Conversation about the Supreme Court and justices",
+          "id": "867872043672326144",
+          "name": "Supreme Court of the United States"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "US Supreme Court nominee Brett Kavanaugh",
+          "id": "1016678775298260992",
+          "name": "Brett Kavanaugh"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2112812682269368372",
+    "created_at": "2026-10-21T07:46:12.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T08:46:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112812682269368372"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/LauraLoomer/st…",
+          "end": 42,
+          "expanded_url": "https://twitter.com/LauraLoomer/status/2112617639109398910",
+          "start": 19,
+          "url": "https://t.co/gA0i4H8X1a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112812682269368372",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112617639109398910",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Loomer一如既往的爱打逆风局…… https://t.co/gA0i4H8X1a"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1707741005490049024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Supreme Court nominee Brett Kavanaugh",
+              "id": "1016678775298260992",
+              "name": "Brett Kavanaugh"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Supreme Court nominee Brett Kavanaugh",
+              "id": "1016678775298260992",
+              "name": "Brett Kavanaugh"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Conversation about the Supreme Court and justices",
+              "id": "867872043672326144",
+              "name": "Supreme Court of the United States"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Supreme Court nominee Brett Kavanaugh",
+              "id": "1016678775298260992",
+              "name": "Brett Kavanaugh"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2112812682269368372",
+        "created_at": "2026-10-21T07:46:12.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T08:46:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112812682269368372"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/LauraLoomer/st…",
+              "end": 42,
+              "expanded_url": "https://twitter.com/LauraLoomer/status/2112617639109398910",
+              "start": 19,
+              "url": "https://t.co/gA0i4H8X1a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112812682269368372",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112617639109398910",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Loomer一如既往的爱打逆风局…… https://t.co/gA0i4H8X1a"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "537709549",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Supreme Court nominee Brett Kavanaugh",
+              "id": "1016678775298260992",
+              "name": "Brett Kavanaugh"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Supreme Court nominee Brett Kavanaugh",
+              "id": "1016678775298260992",
+              "name": "Brett Kavanaugh"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Conversation about the Supreme Court and justices",
+              "id": "867872043672326144",
+              "name": "Supreme Court of the United States"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Supreme Court nominee Brett Kavanaugh",
+              "id": "1016678775298260992",
+              "name": "Brett Kavanaugh"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2112617639109398910",
+        "created_at": "2026-10-20T18:51:10.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T19:51:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112617639109398910"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 118,
+              "id": "1876311676070633472",
+              "start": 107,
+              "username": "amyactonoh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112617639109398910",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 118,
+                "id": "1876311676070633472",
+                "start": 107,
+                "username": "amyactonoh"
+              }
+            ]
+          },
+          "text": "Amy Acton’s stepfather never stood trial and never faced a conviction after Amy Acton accused him of rape. @amyactonoh \n\nHe was accused. He was never convicted. \n\nWe have seen over and over again how anyone can accuse someone of rape. \n\nThey did it to Brett Kavanaugh.\n\nThey did it to President Trump. \n\nLiberal women love accusing men of rape.\n\nI think we have all learned this by now.\n\nAmy Acton’s mother is warning America about how destructive her daughter is.\n\nOhio voters should listen. \n\nAmy Acton locked Ohio down with lies about the China Virus. \n\nShe didn’t think twice about ruining millions of Ohio residents’ lives and businesses when she locked Ohio down as Ohio’s Health Director. \n\nDo you really think she has a leg to stand on when it comes to her credibility? \n\nAmy Acton is a drunk and a liar."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 163,
+          "impression_count": 425185,
+          "like_count": 2205,
+          "quote_count": 261,
+          "reply_count": 1727,
+          "retweet_count": 498
+        },
+        "reply_settings": "everyone",
+        "text": "Amy Acton’s stepfather never stood trial and never faced a conviction after Amy Acton accused him of rape. @amyactonoh \n\nHe was accused. He was never convicted. \n\nWe have seen over and over again how anyone can accuse someone of rape. \n\nThey did it to Brett Kavanaugh.\n\nThey did"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-29T12:56:06.000Z",
+        "description": "My dm function is broken don't dm me\n私信功能坏了不要私信。\n介尔景福，介尔昭明，猗欤缉熙，允怀多福。\n//虯龍鸞鳳，以託君子 @CaramelAster00",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 82,
+                "username": "CaramelAster00"
+              }
+            ]
+          }
+        },
+        "id": "1707741005490049024",
+        "is_identity_verified": false,
+        "location": "习近平床底",
+        "most_recent_tweet_id": "2112812682269368372",
+        "name": "小餅思定",
+        "pinned_tweet_id": "2100962988446675262",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707741005490049024/1696535076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1749059743040364544/kuCee5LE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 528,
+          "following_count": 1539,
+          "like_count": 12504,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 3791
+        },
+        "url": "",
+        "username": "tatibana_sada",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-03-27T00:53:56.000Z",
+        "description": "Investigative Journalist 🇺🇸 Free Spirit🇺🇸Founder of LOOMERED. Host of @LoomerUnleashed Former @Project_Veritas operative. 📸 America First ✡️ Feisty Jewess",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 70,
+                "username": "LoomerUnleashed"
+              },
+              {
+                "end": 110,
+                "start": 94,
+                "username": "Project_Veritas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/lauraloomer",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/lauraloomer",
+                "start": 0,
+                "url": "https://t.co/TQi6eiGwEX"
+              }
+            ]
+          }
+        },
+        "id": "537709549",
+        "is_identity_verified": true,
+        "location": "Florida ",
+        "most_recent_tweet_id": "2112760704046424376",
+        "name": "Laura Loomer",
+        "pinned_tweet_id": "2111165174409302122",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/537709549/1742951506",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1874663547445116928/MsW2vCgM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1937490,
+          "following_count": 7932,
+          "like_count": 136680,
+          "listed_count": 7933,
+          "media_count": 21244,
+          "tweet_count": 114962
+        },
+        "url": "https://t.co/TQi6eiGwEX",
+        "username": "LauraLoomer",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
